@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    
+        <title>Team Checker</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #D9D4C8;
+                color: #24201D;
+                margin: 0;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                min-height: 100vh;
+            }
+
+            section {
+                background-color: #ABA38F;
+                padding: 20px;
+                border-radius: 10px;
+                margin-bottom: 20px;
+                width: 100%;
+                max-width: 400px;
+            }
+
+            h2 {
+                color: #792E29;
+                margin-top: 0;
+            }
+
+            label {
+                display: block;
+                margin: 10px 0;
+                color: #565538;
+                font-weight: bold;
+            }
+
+            input[type="checkbox"] {
+                margin-right: 10px;
+            }
+
+            form {
+                background-color: #ABA38F;
+                padding: 20px;
+                border-radius: 10px;
+                width: 100%;
+                max-width: 400px;
+            }
+
+            select, button {
+                font-size: 16px;
+                padding: 8px;
+                margin-top: 10px;
+                border: 1px solid #565538;
+                background-color: #D9D4C8;
+                color: #24201D;
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            button {
+                cursor: pointer;
+                border-radius: 5px;
+                font-weight: bold;
+            }
+
+            button:hover {
+                background-color: #565538;
+                color: #D9D4C8;
+            }
+
+            #result {
+                margin-top: 20px;
+                font-weight: bold;
+                padding: 10px;
+                background-color: #D9D4C8;
+                border-radius: 5px;
+                border: 1px solid #565538;
+            }
+            
+            nav {
+                background-color: #ABA38F;
+                padding: 10px;
+                border-radius: 10px;
+                width: 100%;
+                max-width: 400px;
+                margin-bottom: 20px;
+                display: flex;
+                justify-content: space-around;
+                box-shadow: 0 2px 8px rgba(36, 32, 29, 0.08);
+            }
+            
+            nav a {
+                color: #792E29;
+                text-decoration: none;
+                padding: 5px 10px;
+                border-radius: 5px;
+                transition: background 0.2s, color 0.2s;
+                font-weight: bold;
+            }
+            
+            nav a:hover {
+                background-color: #565538;
+                color: #D9D4C8;
+            }
+        </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Sign Up</a>
+        <a href="registration.html" class="active">Team Checker</a>
+        <a href="list.html">Players</a>
+    </nav>
+    <section>
+        <h2>Requirements</h2>
+        <label>
+            <input type="checkbox" name="registered" id="registration"> Registered Online
+        </label>
+        <label>
+            <input type="checkbox" name="medical" id="clearance"> Medical Clearance
+        </label>
+    </section>
+
+    <form>
+        <label>
+            Grade level & section:
+            <select name="section" id="section">
+            <option value="Yellow">Grade 7, Ruby</option>
+            <option value="Green">Grade 7, Emerald</option>
+            <option value="Blue">Grade 8, Ruby</option>
+            <option value="Red">Grade 8, Emerald</option>
+            <option value="Blue">Grade 9, Ruby</option>
+            <option value="Red">Grade 9, Emerald</option>
+            <option value="Yellow">Grade 10, Ruby</option>
+            <option value="Green">Grade 10, Emerald</option>
+            </select>
+        </label>
+        <button type="button" py-click="function">Check</button>
+        <div id="result" style="color: black;"></div>
+    </form>
+    <script type="py" src="main.py"></script>
+</body>
+</html>

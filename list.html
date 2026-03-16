@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>List of Players</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #D9D4C8;
+            color: #24201D;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        nav {
+            background-color: #ABA38F;
+            padding: 10px;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 400px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-around;
+            box-shadow: 0 2px 8px rgba(36, 32, 29, 0.08);
+        }
+        nav a {
+            color: #792E29;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background 0.2s, color 0.2s;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #565538;
+            color: #D9D4C8;
+        }
+        .players-container {
+            background-color: #ABA38F;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(36, 32, 29, 0.08);
+            padding: 20px;
+            max-width: 400px;
+            width: 100%;
+            margin-top: 30px;
+        }
+        h1 {
+            color: #792E29;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        button {
+            font-size: 16px;
+            padding: 8px;
+            margin-top: 10px;
+            border: 1px solid #565538;
+            background-color: #792E29;
+            color: #D9D4C8;
+            width: 100%;
+            box-sizing: border-box;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        button:hover {
+            background-color: #24201D;
+            color: #ABA38F;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Sign Up</a>
+        <a href="registration.html">Team Checker</a>
+        <a href="list.html" class="active">Players</a>
+    </nav>
+    <h1>List of Players page:</h1>
+    <div class="players-container">
+        <h2>Intramurals Players:</h2>
+        <button type="button" py-click="show_players">Show Players</button>
+        <ul id="players-list"></ul>
+    </div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
